@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "zstack",
-  "version": "0.15.48",
+  "version": "0.15.51",
   "description": "Zwift’s Codex-native engineering workflows for design, implementation, verification, and review.",
   "author": {
     "name": "Zwift"
